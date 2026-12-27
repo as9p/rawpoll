@@ -34,6 +34,7 @@ With rawpoll, FPS while moving the mouse is whatever your PC normally runs; the 
 - Windows only. Elsewhere the mod does nothing and vanilla input stays.
 - Requires Forge 1.8.9. Lunar Client (now including Badlion) can load Forge mods; rawpoll has not been tested there yet.
 - Tested at 1000, 2000, 4000 and 8000 Hz.
+- Needs a mouse that reports movement. Devices that report a position instead (Remote Desktop, some virtual machines and drawing tablets) do not turn the camera.
 
 ## Config
 
@@ -46,7 +47,7 @@ More: [details, reporting a problem, servers](docs/details.md)
 
 ## Building
 
-Needs a JDK 17 or newer to run Gradle (it fetches a Java 8 toolchain). Run `gradlew build`; the jar lands in `build\libs\`.
+Needs a JDK 17 to 22 to run Gradle, 21 recommended (it fetches a Java 8 toolchain). Run `gradlew build`; the jar lands in `build\libs\`.
 
 ## License
 
