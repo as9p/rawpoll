@@ -16,9 +16,6 @@ public class RawPoll {
     public static final String NAME = "rawpoll";
     public static final String VERSION = "1.0.0";
 
-    /** Compile-time kill switch for turning legacy mouse messages off while grabbed. */
-    static final boolean NOLEGACY_ENABLED = true;
-
     static final Logger LOGGER = LogManager.getLogger(NAME);
 
     private boolean noLegacyWhileGrabbed = true;
@@ -59,7 +56,7 @@ public class RawPoll {
                 LOGGER.warn("Raw input thread failed to start; using vanilla mouse input");
                 return;
             }
-            if (NOLEGACY_ENABLED && noLegacyWhileGrabbed) {
+            if (noLegacyWhileGrabbed) {
                 if (RawPollHelper.initNoLegacy()) {
                     LOGGER.info("Legacy mouse messages will be off while the cursor is grabbed");
                 }

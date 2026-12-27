@@ -7,7 +7,6 @@ plugins {
 
 // Constants:
 
-val baseGroup: String by project
 val mcVersion: String by project
 val version: String by project
 val modid: String by project
